@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofya AI | Your Wise Mentor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+</head>
+<body>
+    <div class="background-decor">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+    <main class="app-container">
+        <aside class="chat-history-sidebar">
+            <div class="history-header">
+                <h2>📋 Chat History</h2>
+                <button id="close-history" class="close-btn" title="Close">✕</button>
+            </div>
+            <div id="history-list" class="history-list"></div>
+        </aside>
+
+        <div class="main-content">
+            <header class="app-header">
+                <div class="logo-section">
+                    <button id="toggle-history" class="history-toggle" title="Chat History">📋</button>
+                    <div class="sofya-avatar">
+                        <img src="https://api.dicebear.com/7.x/adventurer-neutral/svg?seed=Sofya&backgroundColor=ffdfbf" alt="Sofya">
+                    </div>
+                    <div class="sofya-info">
+                        <h1>Sofya</h1>
+                        <p class="status">Online | Wise Mentor & Friend</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="new-chat" title="New Chat">➕</button>
+                    <button id="clear-chat" title="Clear Conversation">🗑️</button>
+                </div>
+            </header>
+
+            <section id="chat-messages" class="chat-messages">
+                <div class="message assistant animate-fade-in">
+                    <div class="message-content">
+                        Hello dear. I'm Sofya, your mentor and friend. How are you feeling today? I'm here to listen and guide you.
+                    </div>
+                </div>
+            </section>
+
+            <footer class="input-area">
+                <div class="input-wrapper">
+                    <textarea id="user-input" placeholder="Type your message here..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn">
+                        ✈️
+                    </button>
+                </div>
+                <p class="footer-note">Sofya is here to support your growth and well-being.</p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
